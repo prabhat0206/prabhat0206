@@ -38,6 +38,7 @@ query($login: String!) {
       }
     }
     contributionsCollection {
+      totalCommitContributions
       restrictedContributionsCount
       contributionCalendar {
         totalContributions
@@ -105,7 +106,10 @@ def build(u: dict) -> str:
     now = datetime.now(timezone.utc)
     repos = [r for r in u["repositories"]["nodes"] if r["name"] not in SKIP and not r["isPrivate"]][:3]
     days = [d for w in u["contributionsCollection"]["contributionCalendar"]["weeks"] for d in w["contributionDays"]]
-    total = u["contributionsCollection"]["contributionCalendar"]["totalContributions"] + u["contributionsCollection"]["restrictedContributionsCount"]
+    cc = u["contributionsCollection"]
+    total = cc["contributionCalendar"]["totalContributions"] + cc["restrictedContributionsCount"]
+    # public commits + private contributions (GitHub only exposes private work as a single count)
+    commits = cc["totalCommitContributions"] + cc["restrictedContributionsCount"]
     st = streak(days, now)
 
     releases = [(r["name"], r["releases"]["nodes"][0]) for r in u["repositories"]["nodes"] if r["releases"]["nodes"] and not r["isPrivate"]]
@@ -128,8 +132,13 @@ def build(u: dict) -> str:
         y += 62
         body += hline(P, W - P, y - 28)
     y += 10
-    col = (W - 2 * P) / 3
-    cells = [("LATEST RELEASE", latest), ("CURRENT STREAK", f"{st} days"), ("LAST 12 MONTHS", f"{fmt(total)} contributions")]
+    cells = [
+        ("COMMITS · 12 MO", fmt(commits)),
+        ("CONTRIBUTIONS · 12 MO", fmt(total)),
+        ("CURRENT STREAK", f"{st} days"),
+        ("LATEST RELEASE", latest),
+    ]
+    col = (W - 2 * P) / len(cells)
     for i, (label, value) in enumerate(cells):
         x = P + i * col
         body += f'<text class="mono-s" x="{x:.0f}" y="{y}">{label}</text>'
