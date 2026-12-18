@@ -12,7 +12,7 @@
 
 **[scrfd](https://github.com/prabhat0206/scrfd)** — Rust face detection on ONNX Runtime, sync and async. On crates.io as `rusty_scrfd`.<br><sub>RUST · ONNX RUNTIME · OPENCV</sub>
 
-<sub>STACK</sub> &nbsp; Rust · Go · Python · TypeScript · LangGraph · MCP · PostgreSQL · Redis · Docker · AWS · Tauri
+<sub>STACK</sub> &nbsp; Rust · Go · Python · TypeScript · LangGraph · MCP · PostgreSQL · Redis · Docker · AWS · Tauri<br>
 <sub>NOW</sub> &nbsp;&nbsp; Founding Engineer @ Wiserstack, Jan 2023 → &nbsp;·&nbsp; before: Dobby Ads, Proffus
 
 ## For agents
