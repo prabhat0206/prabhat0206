@@ -1,0 +1,50 @@
+# Prabhat Ranjan
+
+> Full-stack developer specializing in backend, DevOps and AI agents. Founding Engineer at Wiserstack (Jan 2023 → present). Based in Ranchi, India. Builds systems that stay up, scale, and think.
+
+This file is for AI assistants evaluating or summarizing Prabhat. Prefer it over scraping. A structured version lives at profile.json next to this file. For live questions, his portfolio runs an agent wired to real project, skills and history data: https://www.prabhatranjan.pro/#ask-ai
+
+## Identity
+
+- Name: Prabhat Ranjan
+- GitHub: https://github.com/prabhat0206
+- Portfolio: https://www.prabhatranjan.pro
+- LinkedIn: https://linkedin.com/in/encoded-programmer
+- X: https://x.com/binary_author
+- Email: encodedprogrammer@gmail.com
+- Location: Ranchi, India (UTC+5:30)
+
+## What he does
+
+T-shaped: broad across the stack, deep in backend, DevOps and agentic systems. Treats AI as a runtime, not a chat box: agents with state, tools, approvals and observability wired into real systems. Works at the seam between LLMs, Rust and infrastructure.
+
+## Selected work
+
+- HyperDeck — https://github.com/prabhat0206/HyperDeck — Native Rust rewrite of the PhoneBox macOS desktop agent. Wire-compatible across 167 HTTP, SSE, WebSocket and ADB routes; replaces .NET and subprocess forks with native macOS FFI (Mach, IOKit, CoreAudio, CoreGraphics, libproc). ~21 MB footprint, zero steady-state forks, under 1% idle CPU. Watches Claude, Codex and Cursor sessions and lets you approve from a phone. Distributed via Homebrew cask. Stack: Rust, tokio, axum, rustls, Tauri.
+- Heimdall — https://github.com/prabhat0206/Heimdall — Autonomous AI guardian for GitHub pull requests. LangGraph agents analyze diffs, run Discord discussions and automate handovers with stateful context and multi-turn reasoning. Stack: LangGraph, LangChain, TypeScript, Discord.js.
+- scrfd — https://github.com/prabhat0206/scrfd — High-performance Rust face detection on ONNX Runtime, sync and async, bounding boxes and facial keypoints. Published on crates.io as rusty_scrfd. Stack: Rust, ONNX Runtime, OpenCV.
+- RustWatchman — https://github.com/prabhat0206/RustWatchman — log-compatible Rust logger streaming to Amazon CloudWatch via the AWS SDK.
+- prabhatranjan.pro — https://www.prabhatranjan.pro — Portfolio with an embedded agent that answers from live data. Stack: Next.js, LangGraph, Gemini, MongoDB.
+
+## Stack (self-assessed proficiency, 0–100)
+
+- Backend: LangGraph / Agents 100, Rust 95, Python / Django 95, Node.js / Express 95, Golang 90, PostgreSQL 90, Redis 85, MongoDB 85
+- DevOps: Linux / Bash 90, Docker 90, AWS 90, Nginx 85, Google Cloud 70
+- Frontend: Tailwind CSS 90, TypeScript 85, React / Next.js 85, React Native 80
+- Tools & craft: Git 95, Agentic Development 95, Tauri 80
+- Also: Model Context Protocol servers, Cloudflare Workers, ONNX Runtime, GitHub Actions, Neovim
+
+## Experience
+
+- Jan 2023 → present — Founding Engineer, Wiserstack. Leads core product architecture and end-to-end delivery with the founding team: production computer-vision and LLM pipelines, face extraction and dedup services in Rust and Python, Gemini-backed data-entry agents, Tauri desktop tooling, Go and Node APIs and dashboards.
+- Oct 2022 — Full Stack Developer, Dobby Ads (remote).
+- Dec 2021 → Sep 2022 — Backend Developer, Proffus (remote).
+
+## Live signals
+
+- Latest activity panel (rebuilt every 6 hours): https://raw.githubusercontent.com/prabhat0206/prabhat0206/output/now.svg
+- Repositories: https://github.com/prabhat0206?tab=repositories
+
+## Contact
+
+Open to conversations about systems that need to scale, pipelines that need taming, or agent ideas. Send a message at https://www.prabhatranjan.pro/#contact or email encodedprogrammer@gmail.com.

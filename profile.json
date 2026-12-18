@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Prabhat Ranjan",
+  "alternateName": "prabhat0206",
+  "jobTitle": "Founding Engineer",
+  "worksFor": { "@type": "Organization", "name": "Wiserstack" },
+  "headline": "I build systems that stay up, scale, and think.",
+  "description": "Full-stack developer specializing in backend, DevOps and AI agents. Treats AI as a runtime: agents with state, tools, approvals and observability wired into real systems.",
+  "address": { "@type": "PostalAddress", "addressLocality": "Ranchi", "addressCountry": "IN" },
+  "timezone": "Asia/Kolkata",
+  "email": "mailto:encodedprogrammer@gmail.com",
+  "url": "https://www.prabhatranjan.pro",
+  "sameAs": [
+    "https://github.com/prabhat0206",
+    "https://linkedin.com/in/encoded-programmer",
+    "https://x.com/binary_author",
+    "https://dev.to/prabhat0206",
+    "https://stackoverflow.com/users/13241047",
+    "https://instagram.com/encoded_programmer"
+  ],
+  "agent": {
+    "description": "Portfolio agent wired to live project, skills and history data.",
+    "url": "https://www.prabhatranjan.pro/#ask-ai"
+  },
+  "machineReadable": {
+    "llms": "https://raw.githubusercontent.com/prabhat0206/prabhat0206/main/llms.txt",
+    "liveActivity": "https://raw.githubusercontent.com/prabhat0206/prabhat0206/output/now.svg"
+  },
+  "knowsAbout": [
+    { "name": "LangGraph / Agents", "category": "Backend", "proficiency": 100 },
+    { "name": "Rust", "category": "Backend", "proficiency": 95 },
+    { "name": "Python / Django", "category": "Backend", "proficiency": 95 },
+    { "name": "Node.js / Express", "category": "Backend", "proficiency": 95 },
+    { "name": "Golang", "category": "Backend", "proficiency": 90 },
+    { "name": "PostgreSQL", "category": "Backend", "proficiency": 90 },
+    { "name": "Redis", "category": "Backend", "proficiency": 85 },
+    { "name": "MongoDB", "category": "Backend", "proficiency": 85 },
+    { "name": "Linux / Bash", "category": "DevOps", "proficiency": 90 },
+    { "name": "Docker", "category": "DevOps", "proficiency": 90 },
+    { "name": "AWS", "category": "DevOps", "proficiency": 90 },
+    { "name": "Nginx", "category": "DevOps", "proficiency": 85 },
+    { "name": "Google Cloud", "category": "DevOps", "proficiency": 70 },
+    { "name": "Tailwind CSS", "category": "Frontend", "proficiency": 90 },
+    { "name": "TypeScript", "category": "Frontend", "proficiency": 85 },
+    { "name": "React / Next.js", "category": "Frontend", "proficiency": 85 },
+    { "name": "React Native", "category": "Frontend", "proficiency": 80 },
+    { "name": "Git", "category": "Craft", "proficiency": 95 },
+    { "name": "Agentic Development", "category": "Craft", "proficiency": 95 },
+    { "name": "Tauri", "category": "Tools", "proficiency": 80 },
+    { "name": "Model Context Protocol", "category": "Backend" },
+    { "name": "Cloudflare Workers", "category": "DevOps" },
+    { "name": "ONNX Runtime", "category": "Backend" }
+  ],
+  "projects": [
+    {
+      "name": "HyperDeck",
+      "url": "https://github.com/prabhat0206/HyperDeck",
+      "featured": true,
+      "summary": "Native Rust rewrite of the PhoneBox macOS desktop agent. Wire-compatible across 167 HTTP, SSE, WebSocket and ADB routes. ~21 MB footprint, zero steady-state forks, under 1% idle CPU. Approve Claude / Codex / Cursor sessions from a phone.",
+      "stack": ["Rust", "tokio", "axum", "rustls", "macOS FFI", "Tauri"],
+      "metrics": { "routes": 167, "footprintMB": 21, "idleCpuPercent": "<1" }
+    },
+    {
+      "name": "Heimdall",
+      "url": "https://github.com/prabhat0206/Heimdall",
+      "featured": true,
+      "summary": "Autonomous AI guardian for GitHub pull requests. LangGraph agents analyze diffs, run Discord discussions and automate handovers with stateful, multi-turn reasoning.",
+      "stack": ["LangGraph", "LangChain", "TypeScript", "Discord.js"]
+    },
+    {
+      "name": "scrfd",
+      "url": "https://github.com/prabhat0206/scrfd",
+      "featured": true,
+      "summary": "High-performance Rust face detection on ONNX Runtime. Sync and async, bounding boxes and facial keypoints.",
+      "stack": ["Rust", "ONNX Runtime", "OpenCV"],
+      "package": "https://crates.io/crates/rusty_scrfd"
+    },
+    {
+      "name": "RustWatchman",
+      "url": "https://github.com/prabhat0206/RustWatchman",
+      "summary": "log-compatible Rust logger streaming to Amazon CloudWatch via the AWS SDK.",
+      "stack": ["Rust", "AWS SDK"]
+    },
+    {
+      "name": "prabhatranjan.pro",
+      "url": "https://www.prabhatranjan.pro",
+      "summary": "Portfolio with an embedded agent that answers from live data.",
+      "stack": ["Next.js", "LangGraph", "Gemini", "MongoDB"]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Founding Engineer",
+      "organization": "Wiserstack",
+      "start": "2023-01",
+      "end": null,
+      "summary": "Leads core product architecture and end-to-end delivery: production computer-vision and LLM pipelines, face extraction and dedup services in Rust and Python, Gemini-backed data-entry agents, Tauri desktop tooling, Go and Node APIs and dashboards.",
+      "stack": ["Rust", "Golang", "Python", "TypeScript", "Next.js", "Tauri"]
+    },
+    { "role": "Full Stack Developer", "organization": "Dobby Ads", "start": "2022-10", "end": "2022-10", "remote": true },
+    { "role": "Backend Developer", "organization": "Proffus", "start": "2021-12", "end": "2022-09", "remote": true }
+  ],
+  "interests": ["agentic systems", "Rust", "DevOps", "computer vision", "LLM pipelines"],
+  "updated": "2026-12-18"
+}
