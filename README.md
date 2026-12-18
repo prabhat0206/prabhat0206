@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&height=50&lines=Hi%2C+I'm+Prabhat+Ranjan;I+build+systems+that+stay+up%2C+scale%2C+and+think.;Rust+%E2%80%A2+Agentic+AI+%E2%80%A2+DevOps;Founding+Engineer+%40+Wiserstack" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=780&height=50&lines=Hi%2C+I'm+Prabhat+Ranjan;I+build+systems+that+stay+up%2C+scale%2C+and+think.;Rust+%E2%80%A2+Agentic+AI+%E2%80%A2+DevOps;Founding+Engineer+%40+Wiserstack" alt="Typing intro" />
 
 <p>
 <a href="https://prabhatranjan.pro"><img src="https://img.shields.io/badge/Portfolio-prabhatranjan.pro-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
