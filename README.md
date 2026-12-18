@@ -1,27 +1,167 @@
-## Hi 👋, I'm Prabhat Ranjan, an experienced software developer of hands-on expertise in crafting digital solutions.
-### 🚀 Full Stack Developer | DevOps Advocate 
-#### Currently, I thrive as a Full Stack Developer, where I blend my front-end and back-end skills to create seamless web applications. Whether it's crafting pixel-perfect user interfaces or optimizing server performance, I love solving tech challenges.<br> 🔧 DevOps is not just a buzzword for me; it's a way of life. I believe in the power of automation and continuous integration to streamline development and deployment processes. <br><br>
+<div align="center">
 
-- 🌐 Exploring the digital universe, one line of code at a time.
-- 👯 I’m looking to collaborate on **Any Project related python, js, ts and rust**
-- 👨‍💻 All of my projects are available at [GitHub](github.com/prabhat0206)
-- 📫 How to reach me **www.encodedprogrammer@gmail.com**
-- ⚡ Fun fact **I think problems are my best friends.**<br><br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Prabhat+Ranjan;I+build+systems+that+stay+up%2C+scale%2C+and+think.;Rust+%E2%80%A2+Agentic+AI+%E2%80%A2+DevOps;Founding+Engineer+%40+Wiserstack" alt="Typing intro" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/prabhat0206" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="prabhat0206" height="30" width="40" /></a>
-<a href="https://twitter.com/encoded_coder" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="encoded_coder" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/encoded-programmer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="encoded-programmer" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/13241047" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="13241047" height="30" width="40" /></a>
-<a href="https://instagram.com/encoded_programmer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="encoded_programmer" height="30" width="40" /></a>
-</p>
+<br/>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://cassandra.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_cassandra/apache_cassandra-icon.svg" alt="cassandra" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://realm.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/bestofjs/bestofjs-webui/8665e8c267a0215f3159df28b33c365198101df5/public/logos/realm.svg" alt="realm" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://rust-lang.org/logos/rust-logo-512x512.png" alt="rust" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p><br><br>
+<a href="https://prabhatranjan.pro"><img src="https://img.shields.io/badge/Portfolio-prabhatranjan.pro-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://prabhatranjan.pro/#ask-ai"><img src="https://img.shields.io/badge/Ask_my_AI-Talk_to_my_agent-0EA5E9?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Ask my AI" /></a>
+<a href="https://linkedin.com/in/encoded-programmer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/binary_author"><img src="https://img.shields.io/badge/X-@binary__author-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 
-<p><img align="center" src="http://github-readme-streak-stats.herokuapp.com?user=prabhat0206&theme=dark&date_format=M%20j%5B%2C%20Y%5D" alt="prabhat0206" /></p><br>
+<br/><br/>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/encoded"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="encoded" /></a></p><br><br>
+<img src="https://komarev.com/ghpvc/?username=prabhat0206&style=flat-square&color=7C3AED&label=Profile+views" alt="Profile views" />
+<img src="https://img.shields.io/badge/Open_to-new_work-22C55E?style=flat-square" alt="Open to work" />
+<img src="https://img.shields.io/badge/Based_in-India-F97316?style=flat-square" alt="India" />
 
+</div>
+
+<br/>
+
+## `$ whoami`
+
+```yaml
+name:      Prabhat Ranjan
+role:      Founding Engineer @ Wiserstack  (Jan 2023 → now)
+shape:     T-shaped — broad across the stack, deep in Backend, DevOps and AI agents
+focus:     Agentic systems that ship to prod, Rust where latency and memory matter,
+           infra that makes deploys boring
+building:  Native Rust desktop agents · LangGraph / MCP tooling · CV + LLM pipelines
+motto:     Automate everything. Optimize everywhere. Never stop learning.
+```
+
+I don't treat AI as a chat box. I treat it as a **runtime**: agents with state, tools, approvals and observability, wired into real systems. Most of my day is spent at the seam between **LLMs, Rust and infrastructure**.
+
+<br/>
+
+## What I build
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🧠 Agentic AI
+Stateful, multi-turn agents on **LangGraph / LangChain**, remote **MCP servers** with OAuth 2.0 PKCE, Gemini and OpenAI-compatible gateways, phone-side approval hooks for Claude / Codex / Cursor sessions.
+
+</td>
+<td width="33%" valign="top">
+
+### 🦀 Rust systems
+Native macOS daemons on **tokio + axum + rustls**, FFI into Mach / IOKit / CoreAudio, ONNX Runtime inference libraries, WebSocket servers, CloudWatch loggers. Small binaries, bounded memory, zero idle forks.
+
+</td>
+<td width="33%" valign="top">
+
+### ⚙️ DevOps & backend
+Dockerized microservices on **AWS / GCP**, Nginx and Cloudflare Workers at the edge, Go clean-architecture APIs, Django and Express services, Postgres / Redis / MongoDB. Pipelines, observability, signed releases.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## Featured builds
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[HyperDeck](https://github.com/prabhat0206/HyperDeck)** <br/> ![Stars](https://img.shields.io/github/stars/prabhat0206/HyperDeck?style=flat-square&color=7C3AED) | Native Rust rewrite of the PhoneBox macOS desktop agent. Wire-compatible across 167 HTTP / SSE / WebSocket / ADB routes. ~21 MB footprint, zero steady-state forks, under 1% idle CPU. Watches Claude / Codex / Cursor sessions and lets you approve from your phone. Ships via Homebrew cask. | `Rust` `tokio` `axum` `macOS FFI` `Tauri` |
+| **[Heimdall](https://github.com/prabhat0206/Heimdall)** <br/> ![Stars](https://img.shields.io/github/stars/prabhat0206/Heimdall?style=flat-square&color=7C3AED) | Autonomous AI guardian for GitHub pull requests. LangGraph agents analyze diffs, run Discord discussions and automate handovers with stateful context and multi-turn reasoning. | `LangGraph` `LangChain` `TypeScript` `Discord.js` |
+| **[scrfd](https://github.com/prabhat0206/scrfd)** <br/> ![Stars](https://img.shields.io/github/stars/prabhat0206/scrfd?style=flat-square&color=7C3AED) ![Crate](https://img.shields.io/crates/v/rusty_scrfd?style=flat-square&color=F97316) | High-performance Rust face detection on ONNX Runtime. Sync and async APIs, bounding boxes plus facial keypoints. | `Rust` `ONNX Runtime` `OpenCV` |
+| **[RustWatchman](https://github.com/prabhat0206/RustWatchman)** | `log`-compatible Rust logger that streams to Amazon CloudWatch via the AWS SDK. | `Rust` `AWS SDK` |
+| **[prabhatranjan.pro](https://github.com/prabhat0206/prabhatranjan-portfolio)** | My portfolio, with an agent wired to my real projects, skills and history. Ask it anything, it answers from live data. | `Next.js` `LangGraph` `Gemini` `MongoDB` |
+
+At **Wiserstack** I lead architecture for production computer-vision and LLM pipelines: face extraction and dedup services in Rust and Python, Gemini-backed data-entry agents, Tauri desktop tooling, and the Go / Node APIs and dashboards around them.
+
+<br/>
+
+## AI toolbelt
+
+<div align="center">
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge)
+![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+</div>
+
+## Core stack
+
+<div align="center">
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
+
+</div>
+
+<br/>
+
+## Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=prabhat0206&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0e0d0c&title_color=7C3AED&icon_color=0EA5E9&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prabhat0206&layout=compact&theme=tokyonight&hide_border=true&bg_color=0e0d0c&title_color=7C3AED&langs_count=8" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=prabhat0206&theme=tokyonight&hide_border=true&background=0e0d0c&ring=7C3AED&fire=F97316&currStreakLabel=7C3AED" alt="GitHub streak" />
+
+<br/><br/>
+
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prabhat0206/prabhat0206/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prabhat0206/prabhat0206/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/prabhat0206/prabhat0206/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+<br/>
+
+## Let's build something reliable
+
+Have a system that needs to scale, a pipeline that needs taming, or an agent idea? Send a note. I read everything.
+
+<div align="center">
+
+<a href="https://prabhatranjan.pro/#contact"><img src="https://img.shields.io/badge/Contact-prabhatranjan.pro-7C3AED?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact" /></a>
+<a href="mailto:encodedprogrammer@gmail.com"><img src="https://img.shields.io/badge/Email-encodedprogrammer@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://dev.to/prabhat0206"><img src="https://img.shields.io/badge/dev.to-prabhat0206-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="dev.to" /></a>
+<a href="https://stackoverflow.com/users/13241047"><img src="https://img.shields.io/badge/Stack_Overflow-13241047-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+<a href="https://instagram.com/encoded_programmer"><img src="https://img.shields.io/badge/Instagram-encoded__programmer-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.buymeacoffee.com/encoded"><img src="https://img.shields.io/badge/Buy_me_a_coffee-encoded-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
+
+<br/><br/>
+
+<sub>Fun fact: I think problems are my best friends.</sub>
+
+</div>
