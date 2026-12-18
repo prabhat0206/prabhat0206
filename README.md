@@ -1,170 +1,144 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+  <img alt="Prabhat Ranjan — I build systems that stay up, scale, and think." src="assets/hero-dark.svg" width="100%" />
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=780&height=50&lines=Hi%2C+I'm+Prabhat+Ranjan;I+build+systems+that+stay+up%2C+scale%2C+and+think.;Rust+%E2%80%A2+Agentic+AI+%E2%80%A2+DevOps;Founding+Engineer+%40+Wiserstack" alt="Typing intro" />
+Full-stack mastery with deep specialization in Backend and DevOps. I don't treat AI as a chat box. I treat it as a runtime: agents with state, tools, approvals and observability, wired into real systems. Most of my day is spent at the seam between LLMs, Rust and infrastructure.
 
-<p>
-<a href="https://prabhatranjan.pro"><img src="https://img.shields.io/badge/Portfolio-prabhatranjan.pro-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://prabhatranjan.pro/#ask-ai"><img src="https://img.shields.io/badge/Ask_my_AI-Talk_to_my_agent-0EA5E9?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Ask my AI" /></a>
-</p>
-<p>
-<a href="https://linkedin.com/in/encoded-programmer"><img src="https://img.shields.io/badge/LinkedIn-encoded--programmer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/binary_author"><img src="https://img.shields.io/badge/X-@binary__author-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-</p>
-<p>
-<img src="https://komarev.com/ghpvc/?username=prabhat0206&style=flat-square&color=7C3AED&label=Profile+views" alt="Profile views" />
-<img src="https://img.shields.io/badge/Based_in-India-F97316?style=flat-square" alt="India" />
-</p>
+**[Portfolio ↗](https://www.prabhatranjan.pro)** &nbsp;&nbsp; **[Ask my AI anything ↗](https://www.prabhatranjan.pro/#ask-ai)** &nbsp;&nbsp; [LinkedIn ↗](https://linkedin.com/in/encoded-programmer) &nbsp;&nbsp; [X ↗](https://x.com/binary_author) &nbsp;&nbsp; [dev.to ↗](https://dev.to/prabhat0206)
 
-</div>
+<br/>
 
-<h2 align="center">$ whoami</h2>
+## <samp>(01)&nbsp;&nbsp;SELECTED WORK</samp>
 
-```yaml
-name:      Prabhat Ranjan
-role:      Founding Engineer @ Wiserstack  (Jan 2023 → now)
-shape:     T-shaped — broad across the stack, deep in Backend, DevOps and AI agents
-focus:     Agentic systems that ship to prod, Rust where latency and memory matter,
-           infra that makes deploys boring
-building:  Native Rust desktop agents · LangGraph / MCP tooling · CV + LLM pipelines
-motto:     Automate everything. Optimize everywhere. Never stop learning.
-```
+<samp>01 &nbsp;·&nbsp; FEATURED</samp>
 
-<p align="center">
-I don't treat AI as a chat box. I treat it as a <b>runtime</b>: agents with state, tools, approvals and observability, wired into real systems. Most of my day is spent at the seam between <b>LLMs, Rust and infrastructure</b>.
-</p>
+### [HyperDeck ↗](https://github.com/prabhat0206/HyperDeck)
 
-<h2 align="center">What I build</h2>
+Native Rust rewrite of the PhoneBox macOS desktop agent. Wire-compatible across 167 HTTP, SSE, WebSocket and ADB routes, swapping .NET and subprocess forks for native macOS FFI. ~21 MB footprint, zero steady-state forks, under 1% idle CPU. Watches Claude, Codex and Cursor sessions and lets you approve from your phone. Ships via Homebrew cask.
 
-<table align="center">
+<samp>RUST &nbsp;·&nbsp; TOKIO &nbsp;·&nbsp; AXUM &nbsp;·&nbsp; MACOS FFI &nbsp;·&nbsp; TAURI</samp>
+
+<br/>
+
+<samp>02 &nbsp;·&nbsp; FEATURED</samp>
+
+### [Heimdall ↗](https://github.com/prabhat0206/Heimdall)
+
+Autonomous AI guardian for GitHub pull requests. Built with LangGraph agents to analyze code, manage Discord discussions and automate handovers. Stateful context, multi-turn reasoning.
+
+<samp>LANGGRAPH &nbsp;·&nbsp; LANGCHAIN &nbsp;·&nbsp; TYPESCRIPT &nbsp;·&nbsp; DISCORD.JS</samp>
+
+<br/>
+
+<samp>03 &nbsp;·&nbsp; FEATURED</samp>
+
+### [scrfd ↗](https://github.com/prabhat0206/scrfd)
+
+High-performance Rust library for face detection on ONNX Runtime. Sync and async workflows, bounding boxes and facial keypoints. Published on crates.io as `rusty_scrfd`.
+
+<samp>RUST &nbsp;·&nbsp; ONNX RUNTIME &nbsp;·&nbsp; OPENCV &nbsp;·&nbsp; COMPUTER VISION</samp>
+
+<br/>
+
+<samp>04</samp>
+
+### [RustWatchman ↗](https://github.com/prabhat0206/RustWatchman)
+
+`log`-compatible Rust logger that streams to Amazon CloudWatch through the AWS SDK.
+
+<samp>RUST &nbsp;·&nbsp; AWS SDK &nbsp;·&nbsp; CLOUDWATCH</samp>
+
+<br/>
+
+<samp>05</samp>
+
+### [prabhatranjan.pro ↗](https://www.prabhatranjan.pro)
+
+My portfolio, with an agent wired to my real projects, skills and history. It answers with live data, not a script.
+
+<samp>NEXT.JS &nbsp;·&nbsp; LANGGRAPH &nbsp;·&nbsp; GEMINI &nbsp;·&nbsp; MONGODB</samp>
+
+<br/>
+
+## <samp>(02)&nbsp;&nbsp;CAPABILITIES</samp>
+
+T-shaped: broad across the stack, deep where it matters.
+
+<table>
 <tr>
-<td width="33%" valign="top" align="center"><h3>🧠 Agentic AI</h3></td>
-<td width="33%" valign="top" align="center"><h3>🦀 Rust systems</h3></td>
-<td width="33%" valign="top" align="center"><h3>⚙️ DevOps & backend</h3></td>
+<th align="left">Backend &nbsp;<samp>08</samp></th>
+<th align="left">DevOps &nbsp;<samp>05</samp></th>
+<th align="left">Frontend &nbsp;<samp>04</samp></th>
+<th align="left">Tools &amp; Craft &nbsp;<samp>03</samp></th>
 </tr>
 <tr>
-<td width="33%" valign="top">Stateful, multi-turn agents on <b>LangGraph / LangChain</b>, remote <b>MCP servers</b> with OAuth 2.0 PKCE, Gemini and OpenAI-compatible gateways, phone-side approval hooks for Claude / Codex / Cursor sessions.</td>
-<td width="33%" valign="top">Native macOS daemons on <b>tokio + axum + rustls</b>, FFI into Mach / IOKit / CoreAudio, ONNX Runtime inference libraries, WebSocket servers, CloudWatch loggers. Small binaries, bounded memory, zero idle forks.</td>
-<td width="33%" valign="top">Dockerized microservices on <b>AWS / GCP</b>, Nginx and Cloudflare Workers at the edge, Go clean-architecture APIs, Django and Express services, Postgres / Redis / MongoDB. Pipelines, observability, signed releases.</td>
+<td valign="top"><sub>APIs, data models and agent runtimes that hold up under real traffic.</sub></td>
+<td valign="top"><sub>Infrastructure, pipelines and observability, so shipping is boring.</sub></td>
+<td valign="top"><sub>Interfaces that are fast, typed and pleasant to maintain.</sub></td>
+<td valign="top"><sub>The kit I reach for every day, and the practices that tie it together.</sub></td>
+</tr>
+<tr>
+<td valign="top">LangGraph / Agents &nbsp;<samp>100</samp><br/>Rust &nbsp;<samp>95</samp><br/>Python / Django &nbsp;<samp>95</samp><br/>Node.js / Express &nbsp;<samp>95</samp><br/>Golang &nbsp;<samp>90</samp><br/>PostgreSQL &nbsp;<samp>90</samp><br/>Redis &nbsp;<samp>85</samp><br/>MongoDB &nbsp;<samp>85</samp></td>
+<td valign="top">Linux / Bash &nbsp;<samp>90</samp><br/>Docker &nbsp;<samp>90</samp><br/>AWS &nbsp;<samp>90</samp><br/>Nginx &nbsp;<samp>85</samp><br/>Google Cloud &nbsp;<samp>70</samp></td>
+<td valign="top">Tailwind CSS &nbsp;<samp>90</samp><br/>TypeScript &nbsp;<samp>85</samp><br/>React / Next.js &nbsp;<samp>85</samp><br/>React Native &nbsp;<samp>80</samp></td>
+<td valign="top">Git &nbsp;<samp>95</samp><br/>Agentic Development &nbsp;<samp>95</samp><br/>Tauri &nbsp;<samp>80</samp></td>
 </tr>
 </table>
 
-<h2 align="center">Featured builds</h2>
+<samp>ALSO IN ROTATION &nbsp;·&nbsp; MCP SERVERS &nbsp;·&nbsp; CLOUDFLARE WORKERS &nbsp;·&nbsp; ONNX RUNTIME &nbsp;·&nbsp; GITHUB ACTIONS &nbsp;·&nbsp; NEOVIM</samp>
 
-<table align="center">
-<tr>
-<th align="left">Project</th>
-<th align="left">What it is</th>
-<th align="center">Stack</th>
-</tr>
-<tr>
-<td valign="top"><b><a href="https://github.com/prabhat0206/HyperDeck">HyperDeck</a></b><br/><img src="https://img.shields.io/github/stars/prabhat0206/HyperDeck?style=flat-square&color=7C3AED" alt="Stars" /></td>
-<td valign="top">Native Rust rewrite of the PhoneBox macOS desktop agent. Wire-compatible across 167 HTTP / SSE / WebSocket / ADB routes. ~21 MB footprint, zero steady-state forks, under 1% idle CPU. Watches Claude / Codex / Cursor sessions and lets you approve from your phone. Ships via Homebrew cask.</td>
-<td valign="top" align="center">Rust&nbsp;·&nbsp;tokio&nbsp;·&nbsp;axum<br/>macOS&nbsp;FFI&nbsp;·&nbsp;Tauri</td>
-</tr>
-<tr>
-<td valign="top"><b><a href="https://github.com/prabhat0206/Heimdall">Heimdall</a></b><br/><img src="https://img.shields.io/github/stars/prabhat0206/Heimdall?style=flat-square&color=7C3AED" alt="Stars" /></td>
-<td valign="top">Autonomous AI guardian for GitHub pull requests. LangGraph agents analyze diffs, run Discord discussions and automate handovers with stateful context and multi-turn reasoning.</td>
-<td valign="top" align="center">LangGraph&nbsp;·&nbsp;LangChain<br/>TypeScript&nbsp;·&nbsp;Discord.js</td>
-</tr>
-<tr>
-<td valign="top"><b><a href="https://github.com/prabhat0206/scrfd">scrfd</a></b><br/><img src="https://img.shields.io/github/stars/prabhat0206/scrfd?style=flat-square&color=7C3AED" alt="Stars" /><br/><img src="https://img.shields.io/crates/v/rusty_scrfd?style=flat-square&color=F97316" alt="Crate" /></td>
-<td valign="top">High-performance Rust face detection on ONNX Runtime. Sync and async APIs, bounding boxes plus facial keypoints.</td>
-<td valign="top" align="center">Rust&nbsp;·&nbsp;ONNX&nbsp;Runtime<br/>OpenCV</td>
-</tr>
-<tr>
-<td valign="top"><b><a href="https://github.com/prabhat0206/RustWatchman">RustWatchman</a></b><br/><img src="https://img.shields.io/github/stars/prabhat0206/RustWatchman?style=flat-square&color=7C3AED" alt="Stars" /></td>
-<td valign="top"><code>log</code>-compatible Rust logger that streams to Amazon CloudWatch via the AWS SDK.</td>
-<td valign="top" align="center">Rust&nbsp;·&nbsp;AWS&nbsp;SDK</td>
-</tr>
-<tr>
-<td valign="top"><b><a href="https://prabhatranjan.pro">prabhatranjan.pro</a></b><br/><img src="https://img.shields.io/badge/live-prabhatranjan.pro-7C3AED?style=flat-square" alt="Live" /></td>
-<td valign="top">My portfolio, with an agent wired to my real projects, skills and history. Ask it anything, it answers from live data.</td>
-<td valign="top" align="center">Next.js&nbsp;·&nbsp;LangGraph<br/>Gemini&nbsp;·&nbsp;MongoDB</td>
-</tr>
-</table>
+<br/>
 
-<p align="center">
-At <b>Wiserstack</b> I lead architecture for production computer-vision and LLM pipelines: face extraction and dedup services in Rust and Python, Gemini-backed data-entry agents, Tauri desktop tooling, and the Go / Node APIs and dashboards around them.
-</p>
+## <samp>(03)&nbsp;&nbsp;EXPERIENCE</samp>
 
-<h2 align="center">AI toolbelt</h2>
+<samp>JAN 2023 — PRESENT</samp>
 
-<p align="center">
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/Model_Context_Protocol-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge" alt="OpenAI API" />
-<img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-</p>
+### Founding Engineer · Wiserstack
 
-<h2 align="center">Core stack</h2>
+Leading core product architecture and end-to-end delivery with the founding team. Production computer-vision and LLM pipelines: face extraction and dedup services in Rust and Python, Gemini-backed data-entry agents, Tauri desktop tooling, and the Go / Node APIs and dashboards around them.
 
-<p align="center">
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-<img src="https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" />
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS" />
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-<img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim" />
-</p>
+<samp>RUST &nbsp;·&nbsp; GOLANG &nbsp;·&nbsp; PYTHON &nbsp;·&nbsp; TYPESCRIPT &nbsp;·&nbsp; NEXT.JS &nbsp;·&nbsp; TAURI</samp>
 
-<h2 align="center">Stats</h2>
+<br/>
 
-<p align="center">
-<img height="195" src="https://github-readme-stats.vercel.app/api?username=prabhat0206&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0e0d0c&title_color=7C3AED&icon_color=0EA5E9&card_width=437" alt="GitHub stats" />
-<img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prabhat0206&layout=compact&theme=tokyonight&hide_border=true&bg_color=0e0d0c&title_color=7C3AED&langs_count=8&card_width=437" alt="Top languages" />
-</p>
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=prabhat0206&theme=tokyonight&hide_border=true&background=0e0d0c&ring=7C3AED&fire=F97316&currStreakLabel=7C3AED&card_width=890" alt="GitHub streak" />
-</p>
-<p align="center">
+<samp>OCT 2022</samp>
+
+### Full Stack Developer · Dobby Ads <sub>Remote</sub>
+
+<br/>
+
+<samp>DEC 2021 — SEP 2022</samp>
+
+### Backend Developer · Proffus <sub>Remote</sub>
+
+<br/>
+
+## <samp>(04)&nbsp;&nbsp;ACTIVITY</samp>
+
+<img height="195" src="https://github-readme-stats.vercel.app/api?username=prabhat0206&show_icons=true&hide_border=true&bg_color=0e0d0c&title_color=ff5b23&text_color=ece8e1&icon_color=ff5b23&ring_color=ff5b23&card_width=437" alt="GitHub stats" /> <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prabhat0206&layout=compact&hide_border=true&bg_color=0e0d0c&title_color=ff5b23&text_color=ece8e1&langs_count=8&card_width=437" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=prabhat0206&hide_border=true&background=0e0d0c&ring=ff5b23&fire=ff5b23&stroke=1f1d1a&currStreakNum=ece8e1&sideNums=ece8e1&currStreakLabel=ff5b23&sideLabels=8d877e&dates=5a5650&card_width=882" alt="GitHub streak" />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prabhat0206/prabhat0206/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prabhat0206/prabhat0206/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/prabhat0206/prabhat0206/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/prabhat0206/prabhat0206/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
-</p>
 
-<h2 align="center">Let's build something reliable</h2>
+<br/>
 
-<p align="center">Have a system that needs to scale, a pipeline that needs taming, or an agent idea? Send a note. I read everything.</p>
+## <samp>(05)&nbsp;&nbsp;CONTACT</samp>
 
-<p align="center">
-<a href="https://prabhatranjan.pro/#contact"><img src="https://img.shields.io/badge/Contact-prabhatranjan.pro-7C3AED?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact" /></a>
-<a href="mailto:encodedprogrammer@gmail.com"><img src="https://img.shields.io/badge/Email-encodedprogrammer@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://dev.to/prabhat0206"><img src="https://img.shields.io/badge/dev.to-prabhat0206-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="dev.to" /></a>
-</p>
-<p align="center">
-<a href="https://stackoverflow.com/users/13241047"><img src="https://img.shields.io/badge/Stack_Overflow-13241047-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
-<a href="https://instagram.com/encoded_programmer"><img src="https://img.shields.io/badge/Instagram-encoded__programmer-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.buymeacoffee.com/encoded"><img src="https://img.shields.io/badge/Buy_me_a_coffee-encoded-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
-</p>
+### Let's build something reliable.
 
-<p align="center"><sub>Fun fact: I think problems are my best friends.</sub></p>
+Have a system that needs to scale, a pipeline that needs taming, or an agent idea? Send a note. I read everything.
+
+**[Send a message ↗](https://www.prabhatranjan.pro/#contact)** &nbsp;&nbsp; [encodedprogrammer@gmail.com](mailto:encodedprogrammer@gmail.com)
+
+[GitHub](https://github.com/prabhat0206) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/encoded-programmer) &nbsp;·&nbsp; [X](https://x.com/binary_author) &nbsp;·&nbsp; [Instagram](https://instagram.com/encoded_programmer) &nbsp;·&nbsp; [dev.to](https://dev.to/prabhat0206) &nbsp;·&nbsp; [Stack Overflow](https://stackoverflow.com/users/13241047) &nbsp;·&nbsp; [Buy me a coffee](https://www.buymeacoffee.com/encoded)
+
+<br/>
+
+<samp>© 2026 PRABHAT RANJAN &nbsp;·&nbsp; AUTOMATE EVERYTHING, OPTIMIZE EVERYWHERE, NEVER STOP LEARNING.</samp>
