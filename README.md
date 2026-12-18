@@ -1,125 +1,32 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-  <img alt="Prabhat Ranjan — I build systems that stay up, scale, and think." src="assets/hero-dark.svg" width="100%" />
-</picture>
+<a href="https://www.prabhatranjan.pro"><img src="assets/hero.svg" alt="Prabhat Ranjan — I build systems that stay up, scale, and think." width="100%" /></a>
 
-Full-stack mastery with deep specialization in Backend and DevOps. I don't treat AI as a chat box. I treat it as a runtime: agents with state, tools, approvals and observability, wired into real systems. Most of my day is spent at the seam between LLMs, Rust and infrastructure.
+<a href="https://www.prabhatranjan.pro"><img src="assets/btn-portfolio.svg" alt="Visit portfolio" height="44" /></a>&nbsp;&nbsp;<a href="https://www.prabhatranjan.pro/#ask-ai"><img src="assets/btn-ask.svg" alt="Ask my AI anything" height="44" /></a>&nbsp;&nbsp;<a href="https://linkedin.com/in/encoded-programmer"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44" /></a>&nbsp;&nbsp;<a href="https://x.com/binary_author"><img src="assets/btn-x.svg" alt="X" height="44" /></a>
 
-**[Portfolio ↗](https://www.prabhatranjan.pro)** &nbsp;&nbsp; **[Ask my AI anything ↗](https://www.prabhatranjan.pro/#ask-ai)** &nbsp;&nbsp; [LinkedIn ↗](https://linkedin.com/in/encoded-programmer) &nbsp;&nbsp; [X ↗](https://x.com/binary_author) &nbsp;&nbsp; [dev.to ↗](https://dev.to/prabhat0206)
+<img src="assets/marquee.svg" alt="LangGraph / Agents · Rust · Python / Django · Node.js / Express · Golang · Agentic Development · PostgreSQL · Tauri · Linux / Bash · Docker" width="100%" />
 
-<br/>
+<img src="assets/s01.svg" alt="(01) Selected work — 05 projects" width="100%" />
 
-## <samp>(01)&nbsp;&nbsp;SELECTED WORK</samp>
+<a href="https://github.com/prabhat0206/HyperDeck"><img src="assets/p01.svg" alt="HyperDeck — native Rust rewrite of the PhoneBox macOS desktop agent" width="100%" /></a>
 
-<samp>01 &nbsp;·&nbsp; FEATURED</samp>
+<a href="https://github.com/prabhat0206/Heimdall"><img src="assets/p02.svg" alt="Heimdall — autonomous AI guardian for GitHub pull requests" width="100%" /></a>
 
-### [HyperDeck ↗](https://github.com/prabhat0206/HyperDeck)
+<a href="https://github.com/prabhat0206/scrfd"><img src="assets/p03.svg" alt="scrfd — Rust face detection on ONNX Runtime" width="100%" /></a>
 
-Native Rust rewrite of the PhoneBox macOS desktop agent. Wire-compatible across 167 HTTP, SSE, WebSocket and ADB routes, swapping .NET and subprocess forks for native macOS FFI. ~21 MB footprint, zero steady-state forks, under 1% idle CPU. Watches Claude, Codex and Cursor sessions and lets you approve from your phone. Ships via Homebrew cask.
+<a href="https://github.com/prabhat0206/RustWatchman"><img src="assets/p04.svg" alt="RustWatchman — Rust logger for Amazon CloudWatch" width="100%" /></a>
 
-<samp>RUST &nbsp;·&nbsp; TOKIO &nbsp;·&nbsp; AXUM &nbsp;·&nbsp; MACOS FFI &nbsp;·&nbsp; TAURI</samp>
+<a href="https://www.prabhatranjan.pro"><img src="assets/p05.svg" alt="prabhatranjan.pro — portfolio with an agent wired to real data" width="100%" /></a>
 
-<br/>
+<img src="assets/s02.svg" alt="(02) Capabilities — 21 tools" width="100%" />
 
-<samp>02 &nbsp;·&nbsp; FEATURED</samp>
+<img src="assets/capabilities.svg" alt="T-shaped: broad across the stack, deep where it matters. Backend, DevOps, Frontend, Tools and Craft with proficiency" width="100%" />
 
-### [Heimdall ↗](https://github.com/prabhat0206/Heimdall)
+<img src="assets/s03.svg" alt="(03) Experience — 3 roles" width="100%" />
 
-Autonomous AI guardian for GitHub pull requests. Built with LangGraph agents to analyze code, manage Discord discussions and automate handovers. Stateful context, multi-turn reasoning.
+<img src="assets/experience.svg" alt="Founding Engineer at Wiserstack since Jan 2023; Full Stack Developer at Dobby Ads, Oct 2022; Backend Developer at Proffus, Dec 2021 to Sep 2022" width="100%" />
 
-<samp>LANGGRAPH &nbsp;·&nbsp; LANGCHAIN &nbsp;·&nbsp; TYPESCRIPT &nbsp;·&nbsp; DISCORD.JS</samp>
+<img src="assets/s04.svg" alt="(04) Activity — live from GitHub" width="100%" />
 
-<br/>
-
-<samp>03 &nbsp;·&nbsp; FEATURED</samp>
-
-### [scrfd ↗](https://github.com/prabhat0206/scrfd)
-
-High-performance Rust library for face detection on ONNX Runtime. Sync and async workflows, bounding boxes and facial keypoints. Published on crates.io as `rusty_scrfd`.
-
-<samp>RUST &nbsp;·&nbsp; ONNX RUNTIME &nbsp;·&nbsp; OPENCV &nbsp;·&nbsp; COMPUTER VISION</samp>
-
-<br/>
-
-<samp>04</samp>
-
-### [RustWatchman ↗](https://github.com/prabhat0206/RustWatchman)
-
-`log`-compatible Rust logger that streams to Amazon CloudWatch through the AWS SDK.
-
-<samp>RUST &nbsp;·&nbsp; AWS SDK &nbsp;·&nbsp; CLOUDWATCH</samp>
-
-<br/>
-
-<samp>05</samp>
-
-### [prabhatranjan.pro ↗](https://www.prabhatranjan.pro)
-
-My portfolio, with an agent wired to my real projects, skills and history. It answers with live data, not a script.
-
-<samp>NEXT.JS &nbsp;·&nbsp; LANGGRAPH &nbsp;·&nbsp; GEMINI &nbsp;·&nbsp; MONGODB</samp>
-
-<br/>
-
-## <samp>(02)&nbsp;&nbsp;CAPABILITIES</samp>
-
-T-shaped: broad across the stack, deep where it matters.
-
-<table>
-<tr>
-<th align="left">Backend &nbsp;<samp>08</samp></th>
-<th align="left">DevOps &nbsp;<samp>05</samp></th>
-<th align="left">Frontend &nbsp;<samp>04</samp></th>
-<th align="left">Tools &amp; Craft &nbsp;<samp>03</samp></th>
-</tr>
-<tr>
-<td valign="top"><sub>APIs, data models and agent runtimes that hold up under real traffic.</sub></td>
-<td valign="top"><sub>Infrastructure, pipelines and observability, so shipping is boring.</sub></td>
-<td valign="top"><sub>Interfaces that are fast, typed and pleasant to maintain.</sub></td>
-<td valign="top"><sub>The kit I reach for every day, and the practices that tie it together.</sub></td>
-</tr>
-<tr>
-<td valign="top">LangGraph / Agents &nbsp;<samp>100</samp><br/>Rust &nbsp;<samp>95</samp><br/>Python / Django &nbsp;<samp>95</samp><br/>Node.js / Express &nbsp;<samp>95</samp><br/>Golang &nbsp;<samp>90</samp><br/>PostgreSQL &nbsp;<samp>90</samp><br/>Redis &nbsp;<samp>85</samp><br/>MongoDB &nbsp;<samp>85</samp></td>
-<td valign="top">Linux / Bash &nbsp;<samp>90</samp><br/>Docker &nbsp;<samp>90</samp><br/>AWS &nbsp;<samp>90</samp><br/>Nginx &nbsp;<samp>85</samp><br/>Google Cloud &nbsp;<samp>70</samp></td>
-<td valign="top">Tailwind CSS &nbsp;<samp>90</samp><br/>TypeScript &nbsp;<samp>85</samp><br/>React / Next.js &nbsp;<samp>85</samp><br/>React Native &nbsp;<samp>80</samp></td>
-<td valign="top">Git &nbsp;<samp>95</samp><br/>Agentic Development &nbsp;<samp>95</samp><br/>Tauri &nbsp;<samp>80</samp></td>
-</tr>
-</table>
-
-<samp>ALSO IN ROTATION &nbsp;·&nbsp; MCP SERVERS &nbsp;·&nbsp; CLOUDFLARE WORKERS &nbsp;·&nbsp; ONNX RUNTIME &nbsp;·&nbsp; GITHUB ACTIONS &nbsp;·&nbsp; NEOVIM</samp>
-
-<br/>
-
-## <samp>(03)&nbsp;&nbsp;EXPERIENCE</samp>
-
-<samp>JAN 2023 — PRESENT</samp>
-
-### Founding Engineer · Wiserstack
-
-Leading core product architecture and end-to-end delivery with the founding team. Production computer-vision and LLM pipelines: face extraction and dedup services in Rust and Python, Gemini-backed data-entry agents, Tauri desktop tooling, and the Go / Node APIs and dashboards around them.
-
-<samp>RUST &nbsp;·&nbsp; GOLANG &nbsp;·&nbsp; PYTHON &nbsp;·&nbsp; TYPESCRIPT &nbsp;·&nbsp; NEXT.JS &nbsp;·&nbsp; TAURI</samp>
-
-<br/>
-
-<samp>OCT 2022</samp>
-
-### Full Stack Developer · Dobby Ads <sub>Remote</sub>
-
-<br/>
-
-<samp>DEC 2021 — SEP 2022</samp>
-
-### Backend Developer · Proffus <sub>Remote</sub>
-
-<br/>
-
-## <samp>(04)&nbsp;&nbsp;ACTIVITY</samp>
-
-<img height="195" src="https://github-readme-stats.vercel.app/api?username=prabhat0206&show_icons=true&hide_border=true&bg_color=0e0d0c&title_color=ff5b23&text_color=ece8e1&icon_color=ff5b23&ring_color=ff5b23&card_width=437" alt="GitHub stats" /> <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prabhat0206&layout=compact&hide_border=true&bg_color=0e0d0c&title_color=ff5b23&text_color=ece8e1&langs_count=8&card_width=437" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=prabhat0206&hide_border=true&background=0e0d0c&ring=ff5b23&fire=ff5b23&stroke=1f1d1a&currStreakNum=ece8e1&sideNums=ece8e1&currStreakLabel=ff5b23&sideLabels=8d877e&dates=5a5650&card_width=882" alt="GitHub streak" />
+<img src="https://raw.githubusercontent.com/prabhat0206/prabhat0206/output/activity.svg" alt="GitHub activity: contributions, commits, PRs, stars, repos, followers and top languages" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prabhat0206/prabhat0206/output/github-contribution-grid-snake-dark.svg" />
@@ -127,18 +34,10 @@ Leading core product architecture and end-to-end delivery with the founding team
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/prabhat0206/prabhat0206/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
-<br/>
+<a href="https://www.prabhatranjan.pro/#contact"><img src="assets/contact.svg" alt="Let's build something reliable. Send a note at encodedprogrammer@gmail.com" width="100%" /></a>
 
-## <samp>(05)&nbsp;&nbsp;CONTACT</samp>
+<a href="https://www.prabhatranjan.pro/#contact"><img src="assets/btn-message.svg" alt="Send a message" height="44" /></a>&nbsp;&nbsp;<a href="mailto:encodedprogrammer@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="44" /></a>&nbsp;&nbsp;<a href="https://github.com/prabhat0206?tab=repositories"><img src="assets/btn-github.svg" alt="GitHub" height="44" /></a>&nbsp;&nbsp;<a href="https://linkedin.com/in/encoded-programmer"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44" /></a>&nbsp;&nbsp;<a href="https://x.com/binary_author"><img src="assets/btn-x.svg" alt="X" height="44" /></a>
 
-### Let's build something reliable.
+<img src="assets/footer.svg" alt="© 2026 Prabhat Ranjan — Automate everything, optimize everywhere, never stop learning." width="100%" />
 
-Have a system that needs to scale, a pipeline that needs taming, or an agent idea? Send a note. I read everything.
-
-**[Send a message ↗](https://www.prabhatranjan.pro/#contact)** &nbsp;&nbsp; [encodedprogrammer@gmail.com](mailto:encodedprogrammer@gmail.com)
-
-[GitHub](https://github.com/prabhat0206) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/encoded-programmer) &nbsp;·&nbsp; [X](https://x.com/binary_author) &nbsp;·&nbsp; [Instagram](https://instagram.com/encoded_programmer) &nbsp;·&nbsp; [dev.to](https://dev.to/prabhat0206) &nbsp;·&nbsp; [Stack Overflow](https://stackoverflow.com/users/13241047) &nbsp;·&nbsp; [Buy me a coffee](https://www.buymeacoffee.com/encoded)
-
-<br/>
-
-<samp>© 2026 PRABHAT RANJAN &nbsp;·&nbsp; AUTOMATE EVERYTHING, OPTIMIZE EVERYWHERE, NEVER STOP LEARNING.</samp>
+<sub><a href="https://dev.to/prabhat0206">dev.to</a> · <a href="https://stackoverflow.com/users/13241047">Stack Overflow</a> · <a href="https://instagram.com/encoded_programmer">Instagram</a> · <a href="https://www.buymeacoffee.com/encoded">Buy me a coffee</a> · Assets built by <a href="scripts/build_assets.py">scripts/build_assets.py</a></sub>
